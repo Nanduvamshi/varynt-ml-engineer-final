@@ -1,0 +1,32 @@
+{
+  "query": "looking for a class signup page for my yoga business",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "top_score": 0.7700394446008958,
+  "latency_ms": 9,
+  "hits": [
+    {
+      "external_id": "fit-002",
+      "text": "Online yoga teacher wants a class signup page with recurring payment",
+      "score": 0.7700394446008958,
+      "metadata": {
+        "category": "fitness"
+      }
+    },
+    {
+      "external_id": "fit-001",
+      "text": "Yoga studio owner wants a class booking page with email automation",
+      "score": 0.66435133012302,
+      "metadata": {
+        "category": "fitness"
+      }
+    },
+    {
+      "external_id": "fit-007",
+      "text": "Boutique gym wants membership signup with prorated first-month billing",
+      "score": 0.5041369198793917,
+      "metadata": {
+        "category": "fitness"
+      }
+    }
+  ]
+}

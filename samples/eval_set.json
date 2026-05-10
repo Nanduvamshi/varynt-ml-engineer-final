@@ -1,0 +1,22 @@
+[
+  {"query": "I run a yoga studio and need a class signup page", "expected_id": "fit-001"},
+  {"query": "online yoga teacher charging recurring monthly fees", "expected_id": "fit-002"},
+  {"query": "real estate agent in Texas with new listings to promote", "expected_id": "re-001"},
+  {"query": "real estate brokerage with multiple agents needs lead routing", "expected_id": "re-003"},
+  {"query": "B2B SaaS founder launching a product, need a funnel", "expected_id": "saas-001"},
+  {"query": "personal trainer paid newsletter subscription", "expected_id": "fit-003"},
+  {"query": "abandoned cart recovery for an online store", "expected_id": "ecom-001"},
+  {"query": "online course creator with quiz-based opt-ins", "expected_id": "edu-001"},
+  {"query": "marketing agency managing many client funnels needs white-label", "expected_id": "agency-001"},
+  {"query": "dentist new patient lead capture with insurance check", "expected_id": "loc-003"},
+  {"query": "wedding planner with tiered qualification questions", "expected_id": "loc-006"},
+  {"query": "restaurant taking reservations and collecting reviews", "expected_id": "rest-001"},
+  {"query": "nonprofit donation campaign with email follow-up", "expected_id": "np-001"},
+  {"query": "subscription beauty box recurring monthly billing", "expected_id": "ecom-003"},
+  {"query": "B2B agency hosting a webinar with attendance scoring", "expected_id": "saas-003"},
+  {"query": "podcaster wanting to grow newsletter from episodes", "expected_id": "creator-001"},
+  {"query": "language school placement test routing to the right level", "expected_id": "edu-006"},
+  {"query": "boutique hotel direct booking better than OTAs", "expected_id": "rest-004"},
+  {"query": "freemium SaaS with in-app upgrade prompts", "expected_id": "saas-002"},
+  {"query": "branding studio project inquiry with budget qualifier", "expected_id": "agency-005"}
+]

@@ -1,0 +1,32 @@
+{
+  "query": "what is the weather in tokyo today",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "top_score": 0.11348159455182397,
+  "latency_ms": 10,
+  "hits": [
+    {
+      "external_id": "loc-004",
+      "text": "HVAC company wants seasonal tune-up booking with zip-code routing",
+      "score": 0.11348159455182397,
+      "metadata": {
+        "category": "local_services"
+      }
+    },
+    {
+      "external_id": "fit-001",
+      "text": "Yoga studio owner wants a class booking page with email automation",
+      "score": 0.10604852106716689,
+      "metadata": {
+        "category": "fitness"
+      }
+    },
+    {
+      "external_id": "re-008",
+      "text": "Vacation rental host wants booking inquiry form with seasonal pricing",
+      "score": 0.09183059520507919,
+      "metadata": {
+        "category": "real_estate"
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "query": "we need a launch funnel for our SaaS product",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "top_score": 0.6910992732431924,
+  "latency_ms": 14,
+  "hits": [
+    {
+      "external_id": "saas-001",
+      "text": "B2B SaaS founder evaluating funnel builders for an upcoming product launch",
+      "score": 0.6910992732431924,
+      "metadata": {
+        "category": "saas"
+      }
+    },
+    {
+      "external_id": "saas-008",
+      "text": "HR SaaS wants a demo-request flow with company-size routing rules",
+      "score": 0.4995554363052736,
+      "metadata": {
+        "category": "saas"
+      }
+    },
+    {
+      "external_id": "agency-001",
+      "text": "Marketing agency managing 12 client funnels needs white-label support",
+      "score": 0.4881167488864904,
+      "metadata": {
+        "category": "agency"
+      }
+    }
+  ]
+}

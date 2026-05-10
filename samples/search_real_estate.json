@@ -1,0 +1,32 @@
+{
+  "query": "I run a real estate firm and need lead capture funnels",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "top_score": 0.693982733607477,
+  "latency_ms": 3503,
+  "hits": [
+    {
+      "external_id": "re-001",
+      "text": "Real estate agent in Austin needing lead capture funnels for new listings",
+      "score": 0.693982733607477,
+      "metadata": {
+        "category": "real_estate"
+      }
+    },
+    {
+      "external_id": "agency-004",
+      "text": "SEO agency wants free site-audit funnel as a top-of-funnel lead magnet",
+      "score": 0.47005932262024025,
+      "metadata": {
+        "category": "agency"
+      }
+    },
+    {
+      "external_id": "saas-003",
+      "text": "B2B agency wants a webinar registration funnel with lead scoring on attendance",
+      "score": 0.4681638871918361,
+      "metadata": {
+        "category": "saas"
+      }
+    }
+  ]
+}

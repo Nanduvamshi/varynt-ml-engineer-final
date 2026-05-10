@@ -1,0 +1,20 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "collection": "varynt_documents",
+  "n_queries": 20,
+  "precision_at_1": 0.95,
+  "precision_at_3": 1.0,
+  "mrr": 0.975,
+  "latency_ms_p50": 30,
+  "latency_ms_p95": 90,
+  "latency_ms_max": 4227,
+  "misses": [
+    {
+      "query": "I run a yoga studio and need a class signup page",
+      "expected_id": "fit-001",
+      "rank": 2,
+      "actual_top": "fit-002",
+      "actual_top_score": 0.7337
+    }
+  ]
+}
